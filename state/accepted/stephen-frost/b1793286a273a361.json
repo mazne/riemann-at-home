@@ -1,0 +1,25 @@
+{
+  "format": "rah/build/1",
+  "tool": "riemann-at-home 1.1.0",
+  "archive_sha256": "9631b4f020199e580ba86178cb56c6e9b09f690c2369a80dc4334aa93f49c7fc",
+  "toolchain": "leanprover/lean4:v4.33.1",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "build_folder": "/opt/riemann-at-home/lean",
+  "build_id": "b1793286a273a361",
+  "machine": {
+    "os": "Linux 7.0.0-44-generic",
+    "arch": "x86_64",
+    "cpu": "AMD Ryzen AI 7 350 w/ Radeon 860M",
+    "cores": 16
+  },
+  "started": "2026-11-27T06:22:10Z",
+  "recorded": "2026-11-27T06:32:11Z",
+  "busy_seconds": 601,
+  "modules_compiled": 612,
+  "bitmap_b64": "H4sIAAAAAAAC/+3bT2vTYBzA8d+ThBpGsVEvooflMGnx4nXCHHEtsuMQ8eKl3nb0DYiP4AsI6kEFoRfvO4k3B4JXx/AFxFfgmIwNkdYkTbZUk5rVrtb1+4EW+uTp0+d58svzp01FUJpBIwAAAAAAAAAAAAAAE+VMa8WemGHdrFlsOUA8AwAAAMCpYNEFAMaDf+pgCnjhw5aWITpvfnPjZ91/cX7wmI6nxHqcKw3miyKqYMb0HJFL9PdpWAixEgIAAABmaAMg8sYXvXLHb+jb53Tw9cf7y+mxxXS7V9VOXSnR8dZQf6qFSdeP9oYj3fiijKB3zYxLt+Ug2oU4VmZ/Kkvb6Y529sx9vrK/28xuux/I6tyGMuwkg3E/zdr669uOdLls9kiFuzlpjfJF2WP8ov6onVpl0/3cXJaXhHZY2ZvtKIHv+AZ4rRHDabM3L0F3/6HXNJ7Ll8MzrK+aC/3ACFQSbdEpqGQ/srDM364BKw68zHnW3snfnleZQLe/GLh4jCmuv31CPfDLiLDt1LbETF5sfLvXqN5aWb3b7W1GkbS+/vJDxxxenlNca1VqIrPTQtxJXHft4d2RVNsqOvaPuI5smfqjX5O3j5aXd7rzzTMij1XS40txw1zphIlPb4hx9vBKD55dsKRTO+ZAn4xB/usFxmkAf2C0XVs8JY3KXj1eZ+i16Oev8U58gXmMQl6Vzrk4yjAfv6Wav0zX71TRVKZylmFuv8Vq+GLke/8jvcEarP2PwaLlJyeHvJOLVQAA",
+  "olean_digest": "33f2ecfc547caf426a370654fcc09f9270f5b26d139a4543316245458a4641f4",
+  "whole_proof": false,
+  "axioms": null,
+  "final": false,
+  "display_name": "Stephen Frost"
+}
